@@ -1,5 +1,3 @@
-Welcome to the effective-java wiki!
-
 
 
 > [번역 용어 해설](http://bit.ly/2MrlksE)
