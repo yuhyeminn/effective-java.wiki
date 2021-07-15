@@ -19,12 +19,12 @@
 
 ```java
 public class Elvis {
-	public static final Elvis INSTANCE = new Elvis();
-	private Elvis() { } 
+    public static final Elvis INSTANCE = new Elvis();
+    private Elvis() { } 
 	
-	public void leaveTheBuilding() {
-			System.out.println("Whoa baby, I'm outta here!");
-	}
+    public void leaveTheBuilding() {
+        System.out.println("Whoa baby, I'm outta here!");
+    }
 }
 ```
 
@@ -36,9 +36,9 @@ public class Elvis {
     ```java
     ...
     private Elvis() { 
-    	if(Elvis != null) {
-    			throw new Exception();
-    	}	
+        if(Elvis != null) {
+    	    throw new Exception();
+        }	
     } 
     ...
     ```
@@ -53,11 +53,11 @@ public class Elvis {
 
 ```java
 public class Elvis {
-	private static final Elvis INSTANCE = new Elvis();
-	private Elvis() { }
-	public static Elvis getInstance() {return INSTANCE; }
+    private static final Elvis INSTANCE = new Elvis();
+    private Elvis() { }
+    public static Elvis getInstance() {return INSTANCE; }
 	
-	public void leaveTheBuilding() { ... }
+    public void leaveTheBuilding() { ... }
 }
 ```
 
@@ -76,9 +76,9 @@ public class Elvis {
 
 ```java
 public enum Elvis{
-	INSTANCE;
+    INSTANCE;
 
-	public void leavetheBuilding() {...}
+    public void leavetheBuilding() {...}
 }
 ```
 
@@ -96,8 +96,8 @@ public enum Elvis{
 ```java
 // 싱글턴임을 보장해주는 readResolve 메서드
 private Object readResolve(){
-	// '진짜' Elvis를 반환하고, 가짜 Elvis는 가비지 컬렉터에 맡긴다.
-  return INSTANCE;
+    // '진짜' Elvis를 반환하고, 가짜 Elvis는 가비지 컬렉터에 맡긴다.
+    return INSTANCE;
 }
 ```
 
