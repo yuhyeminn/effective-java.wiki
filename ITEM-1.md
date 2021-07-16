@@ -81,14 +81,14 @@
     2. `제공자 등록 API(provider registration API)` : 제공자가 구현체를 등록할 때 사용
     3. `서비스 접근 API(service access API)` : 클라이언트가 서비스의 인스턴스를 얻을 때 사용. 원하는 구현체의 조건을 명시할 수 있음. '유연한 정적 팩터리'의 실체
     4. `서비스 제공자 인터페이스(service provider interface)` : 서비스 인터페이스의 인스턴스를 생성하는 팩터리 객체를 설명함(없으면 리플렉션 사용)
-- 대표적인 서비스 제공자 프레임워크 : `JDBC`
+- **JDBC** ← 대표적인 서비스 제공자 프레임워크
 ```
     Connection - 서비스 인터페이스
     DriverManager.registerDriver - 제공자 등록 API
     DriverManager.getConnection - 서비스 접근 API
     Driver - 서비스 제공자 인터페이스
 ```
-- 브리지 패턴(Bridge pattern) : 서비스 접근 API가 공급자가 제공하는 것보다 더 풍부한 서비스 인터페이스를 클라이언트에게 반환함
+- **브리지 패턴(Bridge pattern)** : 서비스 접근 API가 공급자가 제공하는 것보다 더 풍부한 서비스 인터페이스를 클라이언트에게 반환함
 - 자바6부터 `java.util.ServiceLoader` 라는 범용 서비스 제공자 프레임워크가 제공되어 프레임워크를 직접 만들 필요가 거의 없어졌음
 
 <br/>
