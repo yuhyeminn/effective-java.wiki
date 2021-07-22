@@ -68,16 +68,32 @@ String s = "bikini";
  
 ### 어댑터(Adaptor 또는 View)
 
-- 불변 클래스 X (덜 명확함)
 - 실제 작업은 뒷단 객체에 위임하고, 자신은 제 2의 인터페이스 역할을 해주는 객체
 - 어댑터는 뒷단 객체만 관리하면 됨
-    - 즉, **뒷단 객체 외에는 관리 할 상태가 없기 때문에 뒷단 객체 하나당 어댑터 하나씩만 만들어지면 충분함**
+    - 즉, **뒷단 객체 외에는 관리 할 상태가 없기 때문에 뒷단 객체 하나당 어댑터 하나씩만 만들어지면 됨**
 - ex. `Map` 인터페이스의 `keySet` 메소드
     - `Map` 객체 안의 키 전부를 담은 Set 뷰를 반환
     - 반환한 객체 중 하나를 수정하면 다른 모든 객체가 따라서 바뀜
         - **모두가 똑같은 Map 인스턴스를 대변하기 때문**
+
+        ```java
+        Map<String, Integer> serviceSinceMap = new HashMap<>(); serviceSinceMap.put("Kakao", 2010); 
+        serviceSinceMap.put("Naver", 1999); 
+
+        Set<String> test1 = serviceSinceMap.keySet(); 
+        Set<String> test2 = serviceSinceMap.keySet(); 
+
+        test1.remove("Kakao"); 
+        System.out.println(test1 == test2); // true
+        System.out.println(test1.size()); // 1
+        System.out.println(test2.size()); // 1
+        System.out.println(serviceSinceMap.size()); // 1
+
+        출처: https://sjh836.tistory.com/168 [빨간색코딩]
+        ```
+
     - `keySet`이 뷰 객체를 여러 개 만들어도 상관 없지만, 그럴 필요도 이득도 없음
- 
+        - 그냥 같은 인스턴스라는 소리
 <br/>
  
 ### 오토 박싱(auto boxing)
