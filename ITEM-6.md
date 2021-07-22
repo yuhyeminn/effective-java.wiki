@@ -21,7 +21,6 @@ String s = "bikini";
 
 - 불변 클래스는 정적 팩토리 메소드를 사용해 불필요한 객체 생성을 피할 수 있음
     - `Boolean(String)` 생성자 대신 `Boolean.valueOf(String)` 팩토리 메소드를 사용하는 것이 좋음
-    - 생성자는 호출할 때마다 새로운 객체를 만들지만 팩토리 메소드는 그렇지 않음
  
 <br/>
  
@@ -42,10 +41,10 @@ String s = "bikini";
     - `Pattern` 은 **인스턴스 비용이 높음**
         - 입력받은 정규표현식에 해당하는 `유한 상태 기계(finite state machine)`를 만들기 때문
         - 내부에서 만들어진 정규 표현식용  `Pattern` 인스턴스는 한번 쓰고 버려져서 가비지 컬렉션 대상이 됨
-    - 성능 개선 → 불변의 `Pattern` 인스턴스를 클래스 초기화(정적 초기화) 과정에서 생성해 캐싱해두고, 해당 메소드가 호출될 때마다 이 인스턴스를 재사용함
+    - **개선 → `Pattern` 인스턴스를 클래스 초기화(정적 초기화) 과정에서 생성해 캐싱해두고, 해당 메소드가 호출될 때마다 이 인스턴스를 재사용함**
 
     ```java
-    // 성능 개선
+    // 개선된 예시
     public class RomanNumerals {
         private static final Pattern ROMAN = Pattern.compile(
             	"^(?=.)M*(C[md]|d?c{0,3})"
@@ -94,6 +93,7 @@ String s = "bikini";
 
     - `keySet`이 뷰 객체를 여러 개 만들어도 상관 없지만, 그럴 필요도 이득도 없음
         - 그냥 같은 인스턴스라는 소리
+
 <br/>
  
 ### 오토 박싱(auto boxing)
