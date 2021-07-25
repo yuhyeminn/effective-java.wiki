@@ -84,16 +84,16 @@
  
 ## finalizer와 cleaner의 쓰임새
 
-1. 자원의 소유자가 close 메소드를 호출하지 않는 것에 대비한 안전망 역할
-    - cleaner나 finalizer가 즉시 호출되리라는 보장은 없지만, 클라이언트가 하지 않은 자원 회수를 늦게라도 해주는 것이 나음
-    - 자바 라이브러리의 일부 클래스는 안전망 역할의 finalizer를 제공함
-        - `FileInputStream` `FileOutputStream` `ThreadPoolExecutor`
-2. 네이티브 피어(native peer)와 연결된 객체의 경우
-    - `네이티브 피어(native peer)` 란?
-        - 일반 자바 객체가 네이티브 메소드를 통해 기능을 위임한 네이티브 객체
-        - **자바 객체가 아니라 GC는 그 존재를 알지 못함**
-    - GC가 자바 피어를 회수할 때, 네이티브 피어까지 회수하지 못하기 때문에 cleaner나 finalizer를 적절히 사용함
-        - 단, 성능 저하를 감당할 수 없거나 네이티브 피어가 사용하는 자원을 즉시 회수해야 한다면 `close 메소드` 를 사용해야 함
+#### 1. 자원의 소유자가 close 메소드를 호출하지 않는 것에 대비한 안전망 역할
+- cleaner나 finalizer가 즉시 호출되리라는 보장은 없지만, 클라이언트가 하지 않은 자원 회수를 늦게라도 해주는 것이 나음
+- 자바 라이브러리의 일부 클래스는 안전망 역할의 finalizer를 제공함
+    - `FileInputStream` `FileOutputStream` `ThreadPoolExecutor`
+#### 2. 네이티브 피어(native peer)와 연결된 객체의 경우
+- `네이티브 피어(native peer)` 란?
+    - 일반 자바 객체가 네이티브 메소드를 통해 기능을 위임한 네이티브 객체
+    - **자바 객체가 아니라 GC는 그 존재를 알지 못함**
+- GC가 자바 피어를 회수할 때, 네이티브 피어까지 회수하지 못하기 때문에 cleaner나 finalizer를 적절히 사용함
+    - 단, 성능 저하를 감당할 수 없거나 네이티브 피어가 사용하는 자원을 즉시 회수해야 한다면 `close 메소드` 를 사용해야 함
  
 <br/>
  
