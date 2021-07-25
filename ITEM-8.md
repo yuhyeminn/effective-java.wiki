@@ -142,8 +142,8 @@ public class Room implements AutoCloseable {
 ```
 
 - run 메소드가 호출되는 상황
-    - Room의 close 메소드를 호출할 때
-    - GC가 Room을 회수할 때 까지 클라이언트가 close를 호출하지 않는다면 cleaner가 run메소드를 호출해줄 것
+    - **Room의 close 메소드를 호출할 때**
+    - **GC가 Room을 회수할 때 까지 클라이언트가 close를 호출하지 않는다면 cleaner가 run메소드를 호출**
 - State 인스턴스는 절대 Room 인스턴스를 참조해서는 안됨
     - 순환참조가 생겨 GC가 Room 인스턴스를 회수 할 수 없음
     - 정적이 아닌 중첩클래스는 자동으로 바깥 객체 참조하기 때문에 정적 중첩 클래스로 구현
