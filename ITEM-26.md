@@ -75,17 +75,17 @@ private final Collection<Stamp> stamps = ...;
  
 **💡 로타입은 사용해선 안되지만, 임의 객체를 허용하는 매개변수화 타입은 괜찮다.**
 
-- List는 안되지만 List<Object>는 사용 가능하다는 의미
-- List와 List<Object>의 차이
-    - List는 제네릭 타입에서 완전히 발을 뺐지만, **List<Object>는 모든 타입을 허용한다는 의사를 컴파일러에 명확히 전달함**
-    - 매개변수로 List를 받는 메소드에 List<String>을 넘길 수 있지만, List<Object>를 받는 메소드에는 넘길 수 없음
+- List는 안되지만 List\<Object>는 사용 가능하다는 의미
+- List와 List\<Object>의 차이
+    - List는 제네릭 타입에서 완전히 발을 뺐지만, **List\<Object>는 모든 타입을 허용한다는 의사를 컴파일러에 명확히 전달함**
+    - 매개변수로 List를 받는 메소드에 List<String>을 넘길 수 있지만, List\<Object>를 받는 메소드에는 넘길 수 없음
         - **제네릭의 하위 타입 규칙** 때문(String은 Object의 하위 타입이 아님)
 
-**→ List<Object> 같은 매개변수화 타입을 사용할 때와 달리 List 같은 로타입을 사용하면 타입 안전성을 잃게 된다.**
+**→ List\<Object> 같은 매개변수화 타입을 사용할 때와 달리 List 같은 로타입을 사용하면 타입 안전성을 잃게 된다.**
  
 <br/>
  
-**💡 예제1 - List와 List<Object>** 
+**💡 예제1 - List와 List\<Object>** 
 
 ```java
 // 로 타입(List) 사용 예제
