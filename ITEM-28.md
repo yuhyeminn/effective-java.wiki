@@ -154,6 +154,8 @@ public class **Chooser<T>** {
 
     **→ 이러한 비검사 형변환 경고를 제거하려면 배열 대신 리스트를 쓰면 된다.**
 
+<br/>
+
 **🔨 2. 배열을 리스트로 변경하자**
 
 ```java
@@ -172,7 +174,7 @@ public class Chooser<T> {
 }
 ```
 
-- 코드 양이 늘고, 조금 더 느리지만 런타임에 ClassCastException을 만날 일은 없음
+배열을 리스트로 변경하면 코드 양이 늘고, 조금 더 느리지만 런타임에 ClassCastException을 만날 일은 없게 된다.
  
 <br/>
  
