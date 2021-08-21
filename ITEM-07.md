@@ -24,7 +24,7 @@ public class Stack {
         elements[size++] = e;
     }
 		
-		// 메모리 누수 발생
+    // 메모리 누수 발생
     public Object pop() {
         if (size == 0)
             throw new EmptyStackException();
