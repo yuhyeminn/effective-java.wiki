@@ -152,9 +152,9 @@ public static void main(String[] args) {
  
 <br/>
  
-💡 타입 매개변수에 제약을 두는 제네릭 타입
+**💡 타입 매개변수에 제약을 두는 제네릭 타입**
 
-- Stack 처럼 대다수의 제네릭 타입은 타입 매개변수에 제약을 두지 않음
+- Stack 처럼 **대다수의 제네릭 타입은 타입 매개변수에 제약을 두지 않음**
 - ex. java.util.concurrent.DelayQueue
 
     ```java
