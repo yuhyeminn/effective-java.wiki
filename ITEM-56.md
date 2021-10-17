@@ -71,7 +71,7 @@ E get(int index);
 - {@code} 태그
     - 태그에 감싼 내용을 코드용 폰트로 렌더링 함
     - 태그로 감싼 내용에 포함된 HTML 요소나 다른 자바독 태그를 무시함
-- 문서화 주석에 여러 줄로 된 코드 예시를 넣으려면 {@code}를 다시 <pre>로 감싸면 됨
+- 문서화 주석에 여러 줄로 된 코드 예시를 넣으려면 {@code}를 다시 \<pre>로 감싸면 됨
     - 이렇게 하면 HTML의 탈출 메타문자를 쓰지 않아도 코드 줄바꿈이 그대로 유지됨
     - 단, @ 기호에는 무조건 탈출문자를 붙여야 하니 문서화 주석 안의 코드에서 애너테이션을 사용한다면 주의할 것
 - "this list"
@@ -189,8 +189,8 @@ API 설명에 <, >, & 등의 HTML 메타문자를 포함시키려면 {@literal} 
  * 
  * (Remainder omitted)
  * 
- * @param <K> the type of keys maintained by this map
- * @param <V> the type of mapped values
+ * @param \<K> the type of keys maintained by this map
+ * @param \<V> the type of mapped values
  */
 public interface Map<K, V> { ... }
 ```
