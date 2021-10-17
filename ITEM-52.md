@@ -78,7 +78,7 @@ public class Overriding {
 - [코드52-1] 모든 classify 메소드를 하나로 합친 후 instanceof로 명시적으로 검사하면 Wine의 name메소드와 같은 동작을 할 수 있음
     
     ```java
-    public static String cassify(Collection<?> c) {
+    public static String classify(Collection<?> c) {
         return c instanceof Set ? "집합" :
                c instanceof List ? "리스트" : "그 외";
     }
