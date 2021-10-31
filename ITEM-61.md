@@ -2,8 +2,8 @@
 
 <br/>
  
-> 기본 타입 : int, double boolean ...
-박싱된 기본 타입 : Integer, Double, Boolean ...
+> 기본 타입 : int, double boolean ... <br/>
+> 박싱된 기본 타입 : Integer, Double, Boolean ...
 > 
 
 <br/>
@@ -89,7 +89,7 @@ public static void main(String[] args) {
 
 <br/>
  
-💡 박싱된 기본 타입은 언제 써야 할까?
+**💡 박싱된 기본 타입은 언제 써야 할까?**
 
 1. 컬렉션의 원소, 키, 값으로 사용
     - 컬렉션은 기본 타입을 담을 수 없기에 박싱된 기본 타입을 써야 함
