@@ -1,6 +1,6 @@
 # EFFECTIVE JAVA 3/E
 
-## **🔥 study log**
+## 🔥 study log
 
 - **1주차 (2021.07.12 ~ 2021.07.18)**
     - [아이템 1. 생성자 대신 정적 팩터리 메서드를 고려하라](https://github.com/yuhyeminn/effective-java/wiki/ITEM-01)
@@ -102,7 +102,17 @@
   - [아이템 79. 과도한 동기화는 피하라](https://github.com/yuhyeminn/effective-java/wiki/ITEM-79)
   - [아이템 80. 스레드보다는 실행자, 태스크, 스트림을 애용하라](https://github.com/yuhyeminn/effective-java/wiki/ITEM-80)
   - [아이템 81. wait와 notify보다는 동시성 유틸리티를 애용하라](https://github.com/yuhyeminn/effective-java/wiki/ITEM-81)
-
+- **15주차 (2021.11.29 ~ 2021.12.05)**
+  - [아이템 82. 스레드 안전성 수준을 문서화하라](https://github.com/yuhyeminn/effective-java/wiki/ITEM-82)
+  - [아이템 83. 지연 초기화는 신중히 사용하라](https://github.com/yuhyeminn/effective-java/wiki/ITEM-83)
+  - [아이템 84. 프로그램의 동작을 스레드 스케줄러에 기대지 말라](https://github.com/yuhyeminn/effective-java/wiki/ITEM-84)
+  - [아이템 85. 자바 직렬화의 대안을 찾으라](https://github.com/yuhyeminn/effective-java/wiki/ITEM-85)
+  - [아이템 86. Serializable을 구현할 지는 신중히 결정하라](https://github.com/yuhyeminn/effective-java/wiki/ITEM-86)
+- **16주차 (2021.12.06 ~ 2021.12.09)**
+  - [아이템 87. 커스텀 직렬화 형태를 고려해보라](https://github.com/yuhyeminn/effective-java/wiki/ITEM-86)
+  - [아이템 88. readObject 메서드는 방어적으로 작성하라](https://github.com/yuhyeminn/effective-java/wiki/ITEM-88)
+  - [아이템 89. 인스턴스 수를 통제해야 한다면 readResolve보다는 열거 타입을 사용하라](https://github.com/yuhyeminn/effective-java/wiki/ITEM-89)
+  - [아이템 90. 직렬화된 인스턴스 대신 직렬화 프록시 사용을 검토하라](https://github.com/yuhyeminn/effective-java/wiki/ITEM-90)
 
 <br/>
  
